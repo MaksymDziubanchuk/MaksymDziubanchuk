@@ -2,9 +2,9 @@
 
 ### 💻 Backend Developer | Node.js & TypeScript
 
-I'm focused on building clean, secure, scalable and maintainable backend solutions with **Node.js**, **TypeScript**, **Fastify**, **Express**, **PostgreSQL**, **MongoDB** and modern API design practices.
+I'm focused on building clean, secure, scalable and maintainable backend solutions with **Node.js**, **TypeScript**, **Fastify**, **Express**, **PostgreSQL**, **Redis**, **MongoDB** and modern API design practices.
 
-Currently working on production-style REST APIs with authentication, RBAC, PostgreSQL RLS, OpenAPI documentation, file uploads, payments, WebSockets, admin tooling and deployment workflows.
+Currently building **Cartlify**, an e-commerce backend made the way a commercial one is made. Its business rules live in the database (PostgreSQL RLS, functions, triggers), and about 8,000 tests run on a real PostgreSQL and check every response against the OpenAPI document. It covers products with variants, stock in batches, Stripe payments, EU shop requirements, a real-time chat with an AI assistant, admin journals and accounting reports.
 
 I also have experience with the **MERN stack** and continue expanding my backend, DevOps and API architecture skills.
 
@@ -15,6 +15,7 @@ I also have experience with the **MERN stack** and continue expanding my backend
 **Languages:**  
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-blue?logo=postgresql)
 
 **Backend (core):**  
 ![Node.js](https://img.shields.io/badge/-Node.js-green?logo=node.js)
@@ -26,11 +27,12 @@ I also have experience with the **MERN stack** and continue expanding my backend
 ![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat&logo=openapiinitiative&logoColor=white)
 ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=flat&logo=swagger&logoColor=white)
 ![JSON Schema](https://img.shields.io/badge/JSON%20Schema-000000?style=flat&logo=json&logoColor=white)
+![Pino](https://img.shields.io/badge/Pino-687634?style=flat)
 ![uuid](https://img.shields.io/badge/uuid-%23000000.svg?style=flat)
 
 **Databases, ORM & Cache:**  
-![SQL](https://img.shields.io/badge/-SQL-blue?logo=postgresql)
 ![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
+![PL/pgSQL](https://img.shields.io/badge/PL%2FpgSQL-316192?style=flat&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
 ![Prisma Migrate](https://img.shields.io/badge/Prisma%20Migrate-2D3748?style=flat&logo=prisma&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
@@ -49,9 +51,14 @@ I also have experience with the **MERN stack** and continue expanding my backend
 ![RBAC](https://img.shields.io/badge/RBAC-3C3C3C?style=flat)
 ![HttpOnly Cookies](https://img.shields.io/badge/HttpOnly%20Cookies-3C3C3C?style=flat)
 ![Refresh Token Rotation](https://img.shields.io/badge/Refresh%20Token%20Rotation-3C3C3C?style=flat)
+![CSRF Protection](https://img.shields.io/badge/CSRF%20Protection-3C3C3C?style=flat)
+![Rate Limiting](https://img.shields.io/badge/Rate%20Limiting-3C3C3C?style=flat)
+![Helmet](https://img.shields.io/badge/Helmet-3C3C3C?style=flat)
 ![RLS](https://img.shields.io/badge/PostgreSQL%20RLS-316192?style=flat&logo=postgresql&logoColor=white)
 
 **Data Validation:**  
+![JSON Schema](https://img.shields.io/badge/JSON%20Schema-000000?style=flat&logo=json&logoColor=white)
+![Ajv](https://img.shields.io/badge/Ajv-23C8D2?style=flat)
 ![Joi](https://img.shields.io/badge/-Joi-lightgreen)
 
 **File, Image & Email Handling:**  
@@ -62,6 +69,7 @@ I also have experience with the **MERN stack** and continue expanding my backend
 
 **Payments & Integrations:**  
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=flat)
 
 **Realtime:**  
 ![WebSockets](https://img.shields.io/badge/WebSockets-000000?style=flat)
@@ -73,16 +81,22 @@ I also have experience with the **MERN stack** and continue expanding my backend
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
 ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=flat&logo=redux&logoColor=white)
 
-**Tools & Testing:**  
+**Testing:**  
 ![Jest](https://img.shields.io/badge/-Jest-red?logo=jest)
+![Integration Testing](https://img.shields.io/badge/Integration%20Testing-C21325?style=flat)
+![API Contract Testing](https://img.shields.io/badge/API%20Contract%20Testing-6BA539?style=flat)
+![Stryker](https://img.shields.io/badge/Stryker%20Mutation%20Testing-E74C3C?style=flat)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman)
+
+**Tools:**  
 ![ESLint](https://img.shields.io/badge/-ESLint-blue?logo=eslint)
 ![Prettier](https://img.shields.io/badge/-Prettier-ff69b4?logo=prettier)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=flat)
 
 **Deployment & DevOps:**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat&logo=railway&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
@@ -92,7 +106,7 @@ I also have experience with the **MERN stack** and continue expanding my backend
 
 ## 📚 Currently learning / Planning to use
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Docker in production](https://img.shields.io/badge/Docker%20in%20production-2496ED?style=flat&logo=docker&logoColor=white)
 ![BullMQ](https://img.shields.io/badge/BullMQ-DC382D?style=flat)
 ![AWS ECS](https://img.shields.io/badge/AWS%20ECS-FF9900?style=flat&logo=amazonaws&logoColor=white)
 ![AWS RDS](https://img.shields.io/badge/AWS%20RDS-527FFF?style=flat&logo=amazonrds&logoColor=white)
@@ -109,22 +123,22 @@ I also have experience with the **MERN stack** and continue expanding my backend
 
 ### [🛒 Cartlify – E-commerce Backend API](https://github.com/MaksymDziubanchuk/Cartlify)
 
-Production-style e-commerce backend API built with Fastify, TypeScript, PostgreSQL and Prisma.
+E-commerce backend API built the way a commercial one is built, from the catalog to the accounting report.
 
-- Fastify + TypeScript + PostgreSQL + Prisma backend API
-- 58 documented OpenAPI operations across auth, users, products, categories, orders, payments, favorites, reviews, chat, admin, root and system modules
-- JWT access tokens and refresh token rotation via HttpOnly cookies
-- Role-based access control for USER, ADMIN and ROOT roles
-- PostgreSQL RLS baseline with role/schema scripts and migrations
-- Redis integration for cache and readiness infrastructure
+- Fastify 5 + TypeScript (strict, ESM) + PostgreSQL 17 + Prisma 7 + Redis
+- 150+ API operations documented in OpenAPI across auth, users, products, variants, characteristics, categories, orders, payments, favorites, reviews, chat, admin, root and system modules
+- Business rules enforced in the database: roles, PostgreSQL RLS by the actor of every request, `SECURITY DEFINER` functions, triggers that guard which columns may change
+- Products with variants (size, colour, memory) and a directory of characteristics, catalog filters, search, moderated reviews with votes, favorites
+- Stock in batches with expiry dates: deliveries, write-offs, order reservations released by a background worker, and a log of every stock change
+- Cart, delivery and shipments, consent to the terms, Stripe Checkout with a signed webhook and idempotent refunds
+- EU shop requirements: lowest price of the last 30 days next to a sale price (Omnibus), product safety data (GPSR), personal data export, account deletion and retention periods (GDPR)
+- JWT access tokens and refresh token rotation via HttpOnly cookies, CSRF protection, rate limiting, RBAC for USER, ADMIN and ROOT
 - OAuth flows with Google, GitHub and LinkedIn
-- Cloudinary uploads for avatars and product images
-- SendGrid email verification and password reset flows
-- Stripe checkout session and webhook module
-- WebSocket chat module with guest, user, bot and admin support flows, including current thread, admin queues, message history and thread closing
-- Admin dashboard statistics endpoint
-- Swagger/OpenAPI documentation with tags, security schemes, operation IDs, response descriptions and DTO-based examples
-- GitHub Actions workflows for project automation and validation scripts
+- Cloudinary uploads for avatars and product galleries, SendGrid emails for verification, password reset and orders
+- WebSocket chat for guests and users with an OpenAI assistant that knows the catalog and hands the conversation over to an admin
+- Admin journals, alerts, statistics and accounting reports
+- About 8,000 unit and integration tests on a disposable PostgreSQL and Redis in Docker. Every response is checked against the OpenAPI document. Stripe, SendGrid, Cloudinary and OpenAI run mocked or real, chosen per run. Mutation testing with Stryker
+- GitHub Actions: tests on every push, a manual SQL workflow with approval for production, a check of the database structure against a committed snapshot, secrets masked in public logs
 - Deployed to Railway
 
 🔗 [API Docs](https://cartlify.up.railway.app/documentation/)  
